@@ -1,0 +1,28 @@
+﻿=== DATABASE OBJECTS ===
+DATABASE | pp05_v19 | 8.0.46
+VIEW | v_product_cost,v_order_cost
+PROCEDURES | sp_change_status,sp_create_order,sp_unblock
+TRIGGERS | tr_order_created,tr_order_status
+v_product_cost | 1 | 5702.0340000000 | 2881.5000000000
+v_order_cost | 1 | В производстве | 34334.14
+
+=== READER: SELECT / UPDATE ===
+pp05_reader@% | `pp05_read`@`%` | 2
+ERROR 1142 (42000) at line 1: UPDATE command denied to user 'pp05_reader'@'localhost' for table 'products'
+
+=== WRITER ===
+pp05_writer@% | `pp05_write`@`%` | UPDATE OK
+
+=== OWNER ===
+pp05_owner@% | `pp05_admin`@`%`
+GRANT USAGE ON *.* TO `pp05_owner`@`%`
+GRANT ALL PRIVILEGES ON `pp05_v19`.* TO `pp05_owner`@`%`
+GRANT `pp05_admin`@`%` TO `pp05_owner`@`%`
+
+=== TRANSACTION ROLLBACK ===
+Orders | Lines | Audit
+BEFORE: 3 | 3 | 5
+AFTER:  3 | 3 | 5
+FK ERROR: 1452
+COUNTS EQUAL: True
+ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`pp05_v19`.`order_lines`, CONSTRAINT `order_lines_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `products` (`id`))

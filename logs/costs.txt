@@ -1,0 +1,26 @@
+﻿[
+  {
+    "order_id": 1,
+    "code": "V19-01",
+    "quantity": 4,
+    "material_cost": 5702.0340000000,
+    "operation_cost": 2881.5000000000,
+    "sql_total": 34334.14
+  },
+  {
+    "order_id": 2,
+    "code": "V19-01",
+    "quantity": 5,
+    "material_cost": 5702.0340000000,
+    "operation_cost": 2881.5000000000,
+    "sql_total": 42917.67
+  },
+  {
+    "order_id": 3,
+    "code": "V19-01",
+    "quantity": 6,
+    "material_cost": 5702.0340000000,
+    "operation_cost": 2881.5000000000,
+    "sql_total": 51501.20
+  }
+]

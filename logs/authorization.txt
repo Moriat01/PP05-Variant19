@@ -1,0 +1,10 @@
+﻿2026-12-15 19:17:07 | operator19 | Оператор смены | User | Errors: 0 | Blocked: 0
+2026-12-15 19:18:36 | operator19 | Оператор смены | User | Errors: 1 | Blocked: 0
+2026-12-15 19:18:55 | operator19 | Оператор смены | User | Errors: 0 | Blocked: 0
+2026-12-15 19:19:29 | operator19 | Оператор смены | User | Errors: 1 | Blocked: 0
+2026-12-15 19:19:37 | operator19 | Оператор смены | User | Errors: 2 | Blocked: 0
+2026-12-15 19:19:40 | operator19 | Оператор смены | User | Errors: 3 | Blocked: 1
+2026-12-15 19:23:45 | operator19 | Оператор смены | User | Errors: 0 | Blocked: 0
+2026-12-15 19:24:13 | operator19 | Оператор смены | User | Errors: 1 | Blocked: 0
+2026-12-15 19:24:15 | operator19 | Оператор смены | User | Errors: 3 | Blocked: 1
+2026-12-15 19:24:43 | operator19 | Оператор смены | User | Errors: 0 | Blocked: 0

@@ -1,0 +1,23 @@
+﻿DATABASE: pp05_v19
+MYSQL VERSION: 8.0.46
+
+TABLES: 11
+customers, material_norms, materials, operation_norms, operations, order_audit, order_lines, orders, production_orders, products, users
+
+CUSTOMERS BEFORE IMPORT: 6
+Прочитано: 6; строк в БД: 6
+CUSTOMERS AFTER IMPORT: 6
+DIFFERENCES: 0
+
+
+id        name                  inn         address                       
+--        ----                  ---         -------                       
+000000001 ООО "Поставка"                    г.Пятигорск                   
+000000002 ООО "Кинотеатр Квант" 26320045123 г. Железноводск, ул. Мира, 123
+000000003 ООО "Ромашка"         4140784214  г. Омск, ул. Строителей, 294  
+000000008 ООО "Новый JDTO"      26320045111 г. Железноводсу               
+000000009 ООО "Ипподром"        5874045632  г. Уфа, ул. Набережная,  37   
+000000010 ООО "Ассоль"          2629011278  г. Калуга, ул. Пушкина, 94    
+
+
+
